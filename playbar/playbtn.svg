@@ -1,0 +1,7 @@
+<svg width="56" height="56" viewBox="0 0 56 56" xmlns="http://www.w3.org/2000/svg">
+  <!-- Green circular background -->
+  <circle cx="28" cy="28" r="28" fill="#1DB954"/>
+
+  <!-- Black play icon -->
+  <polygon points="23,18 23,38 39,28" fill="black"/>
+</svg>

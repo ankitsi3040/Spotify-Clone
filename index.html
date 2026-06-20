@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify - Web Player: Music for everyone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="header">
+        <div class="right">
+            <div class="logo">
+                <img src="header/logo.svg">
+            </div>
+            <div class="home">
+                <img
+                    src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none'><circle cx='12' cy='12' r='10' fill='black'/><path d='M12 7.5l5 4v5.5h-3v-3.5h-4v3.5H7v-5.5l5-4z' fill='white'/></svg>">
+            </div>
+            <div class="searchbox">
+                <input type="text" placeholder="What do you want to play?">
+            </div>
+        </div>
+        <div class="left">
+            <h1 class="explorepremium">LOG OUT</h1>
+            <button id="googleLoginBtn" class="google-login-btn">
+                Continue with Google
+            </button>
+            <button id="logoutBtn" class="logout-btn" style="display:none;">
+                Logout
+            </button>
+        </div>
+    </div>
+    <div class="mid">
+        <div class="playlist">
+            <div class="playlist-header">
+                <h1>Your Library</h1>
+                <h2>+ Create</h2>
+            </div>
+            <div class="songlist">
+                <ul>
+                    <li>
+
+                    </li>
+                </ul>
+            </div>
+            <div class="reviews">
+                <a>Legal</a>
+                <a>Privacy Policy</a>
+                <a>Cookies</a>
+                <a>About Ads</a>
+                <a>Accessibility</a>
+            </div>
+        </div>
+        <div class="music">
+            <div class="music-header">
+                <h1>All</h1>
+                <h1>Music</h1>
+                <h1>Podcast</h1>
+            </div>
+            <div class="music-players">
+                <div class="row">
+
+                    <h1>Popular radio</h1>
+                    <div class="music-posters">
+                        <div class="pos1">
+                            <img src="musicposter/download.jfif">
+                            <div class="playbtn">
+                                <img src="playbar/playbtn.svg">
+                            </div>
+                        </div>
+                        <div class="pos2">
+                            <img src="musicposter/d1.jfif">
+                            <div class="playbtn">
+                                <img src="playbar/playbtn.svg">
+                            </div>
+                        </div>
+                        <div class="pos3">
+                            <img src="musicposter/d2.jfif">
+                            <div class="playbtn">
+                                <img src="playbar/playbtn.svg">
+                            </div>
+                        </div>
+                        <div class="pos4">
+                            <img src="musicposter/l and g.jpg">
+                            <div class="playbtn">
+                                <img src="playbar/playbtn.svg">
+                            </div>
+                        </div>
+                        <div class="pos5">
+                            <img src="musicposter/d4.jfif">
+                            <div class="playbtn">
+                                <img src="playbar/playbtn.svg">
+                            </div>
+                        </div>
+                        <div class="pos6">
+                            <img src="musicposter/d5.jfif">
+                            <div class="playbtn">
+                                <img src="playbar/playbtn.svg">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <h1>Made for you</h1>
+                        <div class="music-posters">
+                            <div class="pos1">
+                                <img src="musicposter/download.jfif">
+                                <div class="playbtn">
+                                    <img src="playbar/playbtn.svg">
+                                </div>
+                            </div>
+                            <div class="pos2">
+                                <img src="musicposter/d1.jfif">
+                                <div class="playbtn">
+                                    <img src="playbar/playbtn.svg">
+                                </div>
+                            </div>
+                            <div class="pos3">
+                                <img src="musicposter/d2.jfif">
+                                <div class="playbtn">
+                                    <img src="playbar/playbtn.svg">
+                                </div>
+                            </div>
+                            <div class="pos4">
+                                <img src="musicposter/l and g.jpg">
+                                <div class="playbtn">
+                                    <img src="playbar/playbtn.svg">
+                                </div>
+                            </div>
+                            <div class="pos5">
+                                <img src="musicposter/d4.jfif">
+                                <div class="playbtn">
+                                    <img src="playbar/playbtn.svg">
+                                </div>
+                            </div>
+                            <div class="pos6">
+                                <img src="musicposter/d5.jfif">
+                                <div class="playbtn">
+                                    <img src="playbar/playbtn.svg">
+                                </div>
+                            </div>
+                        </div>
+                        <h1>Your Favourite</h1>
+                        <div class="music-posters">
+                            <div class="pos1">
+                                <img src="musicposter/download.jfif">
+                                <div class="playbtn">
+                                    <img src="playbar/playbtn.svg">
+                                </div>
+                            </div>
+                            <div class="pos2">
+                                <img src="musicposter/d1.jfif">
+                                <div class="playbtn">
+                                    <img src="playbar/playbtn.svg">
+                                </div>
+                            </div>
+                            <div class="pos3">
+                                <img src="musicposter/d2.jfif">
+                                <div class="playbtn">
+                                    <img src="playbar/playbtn.svg">
+                                </div>
+                            </div>
+                            <div class="pos4">
+                                <img src="musicposter/l and g.jpg">
+                                <div class="playbtn">
+                                    <img src="playbar/playbtn.svg">
+                                </div>
+                            </div>
+                            <div class="pos5">
+                                <img src="musicposter/d4.jfif">
+                                <div class="playbtn">
+                                    <img src="playbar/playbtn.svg">
+                                </div>
+                            </div>
+                            <div class="pos6">
+                                <img src="musicposter/d5.jfif">
+                                <div class="playbtn">
+                                    <img src="playbar/playbtn.svg">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            <div class="player">
+                <div class="songinfo">
+
+                </div>
+                <div class="controls">
+                    <img class="previous" src="playbar/pevious.svg">
+                    <img class="play" src="play.svg">
+                    <img class="next" src="playbar/next.svg">
+                </div>
+                <div class="songduration">
+
+                </div>
+                <div class="seekbar">
+                    <div class="circle">
+
+                    </div>
+                </div>
+            </div>
+            <script src="script.js"></script>
+            <script type="module" src="auth.js"></script>
+
+</body>
+
+</html

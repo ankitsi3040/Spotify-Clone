@@ -1,0 +1,313 @@
+body {
+    background-color: black;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+}
+
+.right {
+    display: flex;
+}
+
+.logo img {
+    width: 32px;
+    margin-left: 20px;
+    margin-top: 8px;
+    cursor: pointer;
+}
+
+.home {
+    width: 60px;
+    padding: 0px 20px;
+    margin-top: -6px;
+    cursor: pointer;
+}
+
+.searchbox {
+    margin-top: 8px;
+}
+
+.searchbox input {
+    background-color: rgb(33, 30, 30);
+    color: white;
+    height: 37px;
+    width: 350px;
+    border-radius: 100px;
+    border: none;
+}
+
+.left {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.left h1 {
+    font-size: 15px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: black;
+    background-color: white;
+    height: 20px;
+    padding: 5px 10px;
+    border-radius: 100px;
+    cursor: pointer;
+}
+
+.mid {
+    display: flex;
+    gap: 10px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.playlist {
+    height: calc(100vh - 90px);
+    overflow-y: auto;
+    width: 33vw;
+    background-color: rgb(26, 24, 24);
+    height: 35vw;
+    border-radius: 7px;
+}
+
+.playlist::-webkit-scrollbar {
+    display: none;
+}
+
+.playlist-header {
+    display: flex;
+}
+
+.playlist-header h1 {
+    color: white;
+    font-size: 14px;
+    padding: 15px;
+    cursor: pointer;
+}
+
+.playlist-header h2 {
+    color: white;
+    background-color: rgb(42, 41, 41);
+    height: 20px;
+    padding: 7px 10px;
+    width: 70px;
+    font-size: 13px;
+    border-radius: 100px;
+    margin-left: 16vw;
+    cursor: pointer;
+}
+
+.songnames {
+    color: white;
+    padding: 10px;
+}
+
+.songlist ul {
+    padding: 4px;
+    margin: 0;
+}
+
+.songlist {
+    overflow-y: auto;
+    gap: 10px;
+}
+
+.songlist ul li {
+    padding: 10px 12px;
+    color: white;
+    font-size: 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.songlist ul li:hover {
+    background-color: rgb(42, 41, 41);
+}
+
+.reviews {
+    display: flex;
+    margin: 23px;
+}
+
+.reviews a {
+    padding: 10px;
+    font-size: 10.5px;
+    color: grey;
+    cursor: pointer;
+}
+
+.music {
+    width: 67vw;
+    background-color: rgb(33, 30, 30);
+    height: 35vw;
+    border-radius: 7px;
+    overflow-y: auto;
+    position: relative;
+    scrollbar-width: none;
+
+}
+
+.music::-webkit-scrollbar {
+    display: none;
+}
+
+.music-header {
+    margin-left: 40px;
+    gap: 10px;
+    display: flex;
+    align-content: space-between;
+}
+
+.music-header h1 {
+    font-size: 14px;
+    color: white;
+    background-color: rgb(42, 41, 41);
+    height: 20px;
+    padding: 7px 12px;
+    width: auto;
+    font-size: 13px;
+    border-radius: 100px;
+    cursor: pointer;
+}
+
+.music-players {
+    margin-left: 40px;
+
+}
+
+.music-players h1 {
+    color: white;
+    font-size: 19px;
+}
+
+.music-posters {
+    display: flex;
+    gap: 25px;
+    overflow-x: auto;
+    overflow-y: auto;
+    scrollbar-width: none;
+}
+
+
+.music-posters>div {
+    position: relative;
+}
+
+.music-posters img {
+    width: 170px;
+    border-radius: 7px;
+}
+
+.music-posters::-webkit-scrollbar {
+    display: none;
+}
+
+.playbtn {
+    position: absolute;
+    bottom: 12px;
+    right: 12px;
+    opacity: 0;
+    transform: translateY(8px);
+    transition: 0.25s ease;
+    cursor: pointer;
+}
+
+.music-posters>div:hover .playbtn {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.playbtn img {
+    width: 48px;
+    height: 48px;
+}
+
+.music-posters img:hover {
+    filter: brightness(0.8);
+}
+
+.top img {
+    filter: invert(0.5);
+}
+
+.player {
+    z-index: 100;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 90px;
+    background: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0 20px;
+    justify-content: space-between;
+    padding: 0 20px;
+}
+
+.controls {
+    display: flex;
+    gap: 20px;
+    position: absolute;
+    left: 63%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 20px;
+    margin-bottom: -28px;
+}
+
+.controls img {
+    width: 22px;
+    filter: invert(1);
+    cursor: pointer;
+    margin-bottom: 70px;
+
+}
+
+.songinfo {
+    color: white;
+    width: 470px;
+    height: 70px;
+    /* background-color: rgb(33, 30, 30); */
+    margin-bottom: 30px;
+    border-radius: 7px;
+    padding: 7px;
+
+}
+
+.songduration {
+    color: white;
+    width: 120px;
+    height: 20px;
+    /* background-color: rgb(33, 30, 30); */
+    margin-right: 242px;
+    margin-bottom: 49px;
+    border-radius: 7px;
+    padding: 4px;
+}
+
+.seekbar {
+    height: 2.23px;
+    width: 600px;
+    background-color: white;
+    margin-left: 557px;
+    position: absolute;
+    margin-top: 30px;
+    cursor: pointer;
+}
+
+.circle {
+    width: 10px;
+    height: 10px;
+    background-color: white;
+    border-radius: 50%;
+    display: inline-block;
+    position: relative;
+    bottom: 12px;
+
+}
